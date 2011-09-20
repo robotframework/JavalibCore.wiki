@@ -132,7 +132,9 @@ import the projects to Eclipse. Take a look at the example keywords under
 `run_cygwin.sh`). The run script simply adds the javalib-core jar, it's
 dependencies and the keyword jar to your classpath.
 
-   * [http://robotframework-javatools.googlecode.com/files/javalib-core-example.zip JavaLibCore example]
+   * `Javalib Core example`__
+
+__ http://robotframework-javatools.googlecode.com/files/javalib-core-example.zip
 
 
 JavaTools library
@@ -140,6 +142,6 @@ JavaTools library
 
 JavaTools is a library containing keywords for commonly used tasks. For the
 moment the only keywords it contains are `Set System Property` and `Get System
-Property`. See the
-[http://robotframework-javatools.googlecode.com/svn/javalib-core/tags/javalib-core-0.8/doc/javatools.html
-documentation] for details.
+Property`. See the documentation__ for details.
+
+__ http://robotframework-javatools.googlecode.com/svn/javalib-core/tags/javalib-core-0.8/doc/javatools.html
