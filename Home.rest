@@ -5,3 +5,9 @@ Javalib Core offers a base for implementing Java test libraries to be used
 with Robot Framework
 
 * [[Getting Started]]
+* Downloads__
+* Release Notes
+
+__ https://github.com/robotframework/JavalibCore/downloads
+
+
