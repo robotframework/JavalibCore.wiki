@@ -1,1 +1,7 @@
-Welcome to the JavalibCore wiki!
+Javalib Core
+============
+
+Javalib Core offers a base for implementing Java test libraries to be used
+with Robot Framework
+
+* [[Getting Started]]

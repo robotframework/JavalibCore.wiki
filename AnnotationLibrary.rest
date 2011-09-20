@@ -1,0 +1,100 @@
+﻿AnnotationLibrary
+=================
+
+Introduction
+------------
+
+Annotating methods with `@RobotKeyword` will make them registered as keywords.
+The class that contains the keyword-methods has to be tagged with
+`@RobotKeywords` annotation.  This is perhaps the simplest and the most
+flexible way of creating keywords, the downside is that you need java 1.5 or
+higher to use it. For the moment this is also only java library type that
+supports adding documentation to keywords that robot tools can read.
+
+
+A keyword implementation has to fill the following requirements:
+
+   * it's a method that is annotated with `@RobotKeyword` annotation.
+   * the method is contained in java class that has been annotated with `@RobotKeywords` annotation.
+   * the method is contained in java class which name matches the given ant style `pattern`__, e.g.: `com/acme/**/keyword/**/*.class`
+   * the class has a default constructor
+   * the class is public and non-abstract
+
+__ http://ant.apache.org/manual/dirtasks.html#patterns 
+
+Usage
+-----
+
+======= ==================================================== ====================================
+Setting Value                                                Value
+======= ==================================================== ====================================
+Library org.robotframework.javalib.library.AnnotationLibrary com/acme/`**`/keyword/`**`/`*`.class
+======= ==================================================== ====================================
+
+Or you can create a wrapper library::
+
+    public class MyLibrary extends AnnotationLibrary {
+      public MyLibrary() {
+        super("com/acme/**/keyword/**/*.class");
+      }
+    }
+
+And take it into use like this:
+
+======= =========
+Setting Value
+======= =========
+Library MyLibrary
+======= =========
+
+With wrapper libraries you can also add multiple keyword patterns, eg::
+
+    public class MyLibrary extends AnnotationLibrary {
+      	List<String> keywordPatterns = new ArrayList<String>() {{
+    	  add("com/acme/**/keyword/**/*.class");
+    	  add("org/some/other/place/**.class");
+  	    }};
+  	public MyLibrary() {
+  	    super(keywordPatterns); // keywords are looked in all the places speficied by the different patterns
+        }
+    }
+
+Documenting keywords
+---------------------
+Keyword documentation
+'''''''''''''''''''''
+
+AnnotationLibrary lets the keyword implementer to include keyword
+documentation into the code. This information is used by tools such as
+`Robot IDE`__ and it is also visible in the log files Robot generates. It can
+also be used to generate library reference documentation. The first line of
+the documentation is used as a short description of what the keyword does.
+
+__ http://code.google.com/p/robotframework-ride
+
+Argument names
+''''''''''''''
+
+Keyword argument names used in documentation generation can be added by using
+a special annotation `@ArgumentNames`. Robot framework also uses keyword names
+are to check if the keyword is invoked with a correct number of arguments and
+makes the test fail if incorrect number of arguments is provided.  If the
+argument of the keyword is of type `String[]` can the keyword accept from zero
+to infinity arguments. This should be indicated to Robot framework by
+inserting '`*`' in front of the argument name.
+
+Keyword example
+'''''''''''''''
+
+::
+
+    @RobotKeyword("Launches application with the given arguments.\n\n"
+        + "Example:\n"
+        + "| Launch Application | _com.acme.myapplication.MyApp_ | _--data-file_ | _C:\\data.txt_ |\n")
+    @ArgumentNames({"className", "*args"})
+    public void launchApplication(String className, String[] args) throws Exception {
+        Class<?> clss = Class.forName(className);
+        Method mainMethod = clss.getMethod("main", String[].class);
+        mainMethod.invoke(null, new Object[] { args });
+    }
+
