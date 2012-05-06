@@ -59,6 +59,17 @@ With wrapper libraries you can also add multiple keyword patterns, eg::
         }
     }
 
+You can also provide documentation for the library::
+
+    public class MyLibrary extends AnnotationLibrary {
+        @Override
+        public String getKeywordDocumentation(String keywordName) {
+            if (keywordName.equals("__intro__"))
+                return "This is the general library documentation."
+            return super.getKeywordDocumentation(keywordName);
+        }
+    }
+
 Documenting keywords
 ---------------------
 Keyword documentation
@@ -97,4 +108,3 @@ Keyword example
         Method mainMethod = clss.getMethod("main", String[].class);
         mainMethod.invoke(null, new Object[] { args });
     }
-
