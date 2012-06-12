@@ -33,7 +33,7 @@ Taking into use:
 ======= ================================================= ====================
 Setting Value                                             Value
 ======= ================================================= ====================
-Library org.robotframework.javalib.library.!SpringLibrary com/`**`/keyword.xml
+Library org.robotframework.javalib.library.SpringLibrary  com/`**`/keyword.xml
 ======= ================================================= ====================
 
 Read more about the Spring Framework at http://www.springframework.org/
