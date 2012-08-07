@@ -97,7 +97,7 @@ Library org.robotframework.javalib.library.ClassPathLibrary  com/acme/`**`/keywo
 
 To resolve this problem you can create an alias or a wrapper library that
 hides the ugly keyword pattern.  For example you could create the following
-class in the _default_ package::
+class in the *default* package::
 
     import org.robotframework.javalib.library.ClassPathLibrary;
 
