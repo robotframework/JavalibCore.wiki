@@ -5,10 +5,10 @@ JavaLibCore is a common core for all Robot Framework test libraries written in J
 
 The main advantages are
   * easily extensible and dynamic - just add keywords to the class path
-  * core takes care of communicatin with Robot Framework - just implement keywords
+  * core takes care of communicating with Robot Framework - just implement keywords
   * common functionality readily available (e.g. argument count checking for keywords)
 
-Note that version 1.0 dropped support for Spring Library and Composite Library.
+*Note* Version 1.0 dropped support for Spring Library and Composite Library.
 
 Motivation
 ----------
