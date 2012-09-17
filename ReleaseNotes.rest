@@ -1,0 +1,16 @@
+=============
+Release Notes
+=============
+
+.. contents::
+  :local:
+  :depth: 1
+
+The distributions are available from the `download page`__ or through the Maven central repository.
+
+__ https://github.com/robotframework/SwingLibrary/downloads
+
+JavaLibcore 1.0.1
+==================================
+
+JavaLibcore 1.0.1 is the first public 1.0 release. It removes the support for SpringLibrary and CompositeLibrary. The dependencies have been simplified as a result greatly.
