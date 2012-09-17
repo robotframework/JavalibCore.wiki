@@ -6,7 +6,7 @@ with Robot Framework
 
 * [[Getting Started]]
 * Downloads__
-* Release Notes
+* [[ReleaseNotes]]
 
 __ https://github.com/robotframework/JavalibCore/downloads
 
