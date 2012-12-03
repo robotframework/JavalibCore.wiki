@@ -10,6 +10,26 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
+
+JavaLibcore 1.0.2
+=================
+
+JavaLibcore 1.0.2 fixes a critical issue that prevented annotations from working if the library was in a path with spaces.
+
+
+All fixes and enhancements in 1.0.2:
+
+============ ======== ================================================================================
+     ID      Priority                                 Summary
+============ ======== ================================================================================
+`Issue 6`_   Critical Annotation library does not find keywords from paths with url encoded characters
+============ ======== ================================================================================
+
+.. _Issue 6: https://github.com/robotframework/JavalibCore/issues/6
+
+Altogether 1 issue.
+
+
 JavaLibcore 1.0.1
 ==================================
 
