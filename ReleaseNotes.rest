@@ -11,23 +11,25 @@ The distributions are available from the `download page`__ or through the Maven 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
 
-JavaLibcore 1.0.2
+JavaLibcore 1.0.3
 =================
 
-JavaLibcore 1.0.2 fixes a critical issue that prevented annotations from working if the library was in a path with spaces.
+JavaLibcore 1.0.3 fixes a critical issue that prevented annotations from working if the library was in a path with spaces. This release also fixes a bug in type conversions which could force arguments to null.
 
 
-All fixes and enhancements in 1.0.2:
+All fixes and enhancements in 1.0.3:
 
 ============ ======== ================================================================================
      ID      Priority                                 Summary
 ============ ======== ================================================================================
 `Issue 6`_   Critical Annotation library does not find keywords from paths with url encoded characters
+`Issue 5`_   High     arguments are changed to null when passed to a parameter type other than Integer, String, Double or Long
 ============ ======== ================================================================================
 
 .. _Issue 6: https://github.com/robotframework/JavalibCore/issues/6
+.. _Issue 5: https://github.com/robotframework/JavalibCore/issues/5
 
-Altogether 1 issue.
+Altogether 2 issues.
 
 
 JavaLibcore 1.0.1
