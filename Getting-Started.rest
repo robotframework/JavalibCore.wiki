@@ -22,8 +22,10 @@ several classes.
 The other, better way of doing this is to have a library that implements
 methods `String[] getKeywordNames()` and `Object runKeyword(String
 keywordName, Object[] arguments)`. This gives us more liberty to decide how we
-want to run and implement our keywords.
-
+want to run and implement our keywords. Also you should remember to implement method 
+`String[] getKeywordDocumentation(String keywordName)` in the library and specifically 
+`equals __intro__`, which will be used to generate API introduction chapter.
+ 
 JavaLibCore provides an implementation of the latter library model. You can
 add keywords either by simply implementing a `Keyword` -interface and having
 your classes in the classpath when running Robot, or by tagging methods with
