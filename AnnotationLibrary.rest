@@ -90,7 +90,7 @@ Keyword argument names used in documentation generation can be added by using
 a special annotation `@ArgumentNames`. Robot framework also uses keyword names
 are to check if the keyword is invoked with a correct number of arguments and
 makes the test fail if incorrect number of arguments is provided.  If the
-argument of the keyword is of type `String[]` can the keyword accept from zero
+argument of the keyword is of type `String[]` the keyword accepts from zero
 to infinity arguments. This should be indicated to Robot framework by
 inserting '`*`' in front of the argument name.
 
