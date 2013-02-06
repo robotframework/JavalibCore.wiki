@@ -65,7 +65,7 @@ You can also provide documentation for the library::
         @Override
         public String getKeywordDocumentation(String keywordName) {
             if (keywordName.equals("__intro__"))
-                return "This is the general library documentation."
+                return "This is the general library documentation.";
             return super.getKeywordDocumentation(keywordName);
         }
     }
