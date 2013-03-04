@@ -95,7 +95,7 @@ makes the test fail if incorrect number of arguments is provided.  If the
 argument of the keyword is of type `String[]` the keyword accepts from zero
 to infinity arguments. This should be indicated to Robot framework by
 inserting '`*`' in front of the argument name.
-In overloaded cases optional argument should be marked by inserting '`=`' at the end of the argument name.
+In overloaded cases optional argument must be marked by inserting '`=`' at the end of the argument name.
 
 Keyword examples
 ''''''''''''''''
