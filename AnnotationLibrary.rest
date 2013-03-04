@@ -96,8 +96,8 @@ argument of the keyword is of type `String[]` the keyword accepts from zero
 to infinity arguments. This should be indicated to Robot framework by
 inserting '`*`' in front of the argument name.
 
-Keyword example
-'''''''''''''''
+Keyword examples
+''''''''''''''''
 
 ::
 
@@ -110,3 +110,15 @@ Keyword example
         Method mainMethod = clss.getMethod("main", String[].class);
         mainMethod.invoke(null, new Object[] { args });
     }
+
+    @RobotKeyword("Overloaded")
+    @ArgumentNames({"argument1", "argument2="})
+    public void overloadedKeyword(String argument1, String argument2) {
+        System.out.println("Arg1 :"+argument1+" arg2:"+argument2);
+    }
+
+    @RobotKeywordOverload
+    public void overloadedKeyword(String argument1) {
+        overloadedKeyword(argument1, "hello");
+    }
+
