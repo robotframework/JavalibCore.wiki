@@ -11,6 +11,19 @@ The distributions are available from the `download page`__ or through the Maven 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
 
+JavaLibcore 1.1
+===============
+
+This release adds possibility for using overloaded method definitions in AnnotationLibrary.
+
+============ ======== ================================================================================
+     ID      Priority                                 Summary
+============ ======== ================================================================================
+`Issue 4`_   High     support using overloaded methods to implement a keyword for AnnotationLibrary
+============ ======== ================================================================================
+
+.. _Issue 4: https://github.com/robotframework/JavalibCore/issues/4
+
 JavaLibcore 1.0.3
 =================
 
