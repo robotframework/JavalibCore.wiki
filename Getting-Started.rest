@@ -39,7 +39,7 @@ implementations of libraries so you don't need to your own. You only need to
 write keyword implementations. How the libraries find the keywords is
 explained below.
 
-There are three different ways of creating keywords with Javalib Core:
+There are two different ways of creating keywords with Javalib Core:
 
   * [[ClassPathLibrary]]: Searches for keywords in the classpath. The class name
     is mapped to a keyword name. To create a keyword with the name `Do My
