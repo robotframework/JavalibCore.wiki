@@ -6,9 +6,9 @@ Release Notes
   :local:
   :depth: 1
 
-The distributions are available from the `download page`__ or through the Maven central repository.
+Project jar can be downloaded directly from the `Maven Repository`__
 
-__ https://github.com/robotframework/JavalibCore/downloads
+__ http://search.maven.org/remotecontent?filepath=org/robotframework/javalib-core/1.1/javalib-core-1.1.jar
 
 
 JavaLibcore 1.1
