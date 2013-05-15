@@ -8,7 +8,7 @@ Release Notes
 
 The distributions are available from the `download page`__ or through the Maven central repository.
 
-__ https://github.com/robotframework/SwingLibrary/downloads
+__ https://github.com/robotframework/JavalibCore/downloads
 
 
 JavaLibcore 1.1
