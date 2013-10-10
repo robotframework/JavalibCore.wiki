@@ -10,6 +10,18 @@ Project jar can be downloaded directly from the `Maven Repository`__
 
 __ http://search.maven.org/remotecontent?filepath=org/robotframework/javalib-core/1.1/javalib-core-1.1.jar
 
+JavaLibcore 1.2
+===============
+
+Version 1.2 adds a new @Autowired annotation for finding the keywords and annotation library instances. See the [[AnnotationLibrary]] documentation for more information. Many thanks to Markus Bernhardt for contributing this new feature!
+
+============ ======== ================================================================================
+     ID      Priority                                 Summary
+============ ======== ================================================================================
+`Issue 8`_   Medium   Inject library instance to keyword class instances
+============ ======== ================================================================================
+
+.. _Issue 8: https://github.com/robotframework/JavalibCore/issues/8
 
 JavaLibcore 1.1
 ===============
