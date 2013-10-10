@@ -75,7 +75,10 @@ You can also provide documentation for the library::
 Autowired Annotation
 --------------------
 
-JavalibCore 1.2 provides a new way for the Annotation class instance and the Keywords class instances to find each other. The annotation `@Autowired` in the keywords classes or annotation library class field is automatically populated by the library by matching class when the library instance is created.
+JavalibCore 1.2 provides a new way for the Annotation class instance and the Keywords 
+class instances to find each other. The annotation `@Autowired` in the fields of keywords 
+classes or fields of annotation library class is automatically populated by the library by 
+instance of matching class when the library instance is created.
 
 Example of `@Autowired` annotation:
 
