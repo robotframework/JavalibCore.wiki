@@ -98,11 +98,12 @@ inserting '`*`' in front of the argument name.
 In overloaded cases optional argument must be marked by inserting '`=`' at the end of the argument name.
 
 Autowire Annotation
-'''''''''''''''''''
+-------------------
 
 JavalibCore 1.2 provides a new way for the Annotation class instance and the Keywords class instances to find each other. The annotation `@Autowired` in the keywords classes or annotation class field is automatically populated by the library by matching class when the library instance is created.
 
 Example of `@Autowired` annotation:
+
 
 ::
 
