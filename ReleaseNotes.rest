@@ -10,6 +10,11 @@ Project jar can be downloaded directly from the `Maven Repository`__
 
 __ http://search.maven.org/remotecontent?filepath=org/robotframework/javalib-core/1.2/javalib-core-1.2.jar
 
+JavaLibcore 1.2.1
+=================
+
+Version 1.2.1 is a minor release, that fixes a potential null pointer exception. Thanks to Amir Simhi for the fix!
+
 JavaLibcore 1.2
 ===============
 
