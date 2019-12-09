@@ -1,6 +1,6 @@
 # New Features
 
-- Supports [kwargs](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#free-keyword-arguments-kwargs)
+- Supports [kwargs](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#free-keyword-arguments-kwargs) and [named arguments](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#named-argument-syntax-with-dynamic-libraries)
 - Injects defined default values with correct types to method call (no need to RobotOverload or putting those to array or list)
 
 # Technical changes
