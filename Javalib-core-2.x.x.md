@@ -6,6 +6,7 @@
 # Technical changes
 
 - Needs Java 8+
+- [Remote library](https://github.com/ombre42/jrobotremoteserver) 3.0 is not working with this javalib-core because of type change of returned keyword names. Issue at [here](https://github.com/ombre42/jrobotremoteserver/blob/jrobotremoteserver-3.0/src/main/java/org/robotframework/remoteserver/library/DynamicApiRemoteLibrary.java#L40). Fix is to copy array instead of casting. Fix/PR to that coming.
 
 # Changes needed in libraries using Javalib-core
 
