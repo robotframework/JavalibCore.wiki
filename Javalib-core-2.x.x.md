@@ -2,6 +2,7 @@
 
 - Supports [kwargs](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#free-keyword-arguments-kwargs) and [named arguments](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#named-argument-syntax-with-dynamic-libraries)
 - Injects defined default values with correct types to method call (no need to RobotOverload or putting those to array or list)
+- Varargs can be any type, as long as given data is correct type and all varargs have same type. ([Issue](https://github.com/robotframework/JavalibCore/issues/12))
 
 # Technical changes
 
