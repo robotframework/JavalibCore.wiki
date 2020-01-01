@@ -31,17 +31,4 @@
     public String openBrowser(String url, String browserName, String alias, String  remoteUrl, String desiredCapabilities, String browserOptions, boolean isWebDriverManager) {
 ...
 ```
-- Varargs needs to be marked with prefix `*` to allow javalib-core to construct arguments correctly for reflection call. This includes also default values, if not defining those as defined on previous change. So other possibility for previous fix could be 
-```
-@ArgumentNames({ "url", "browserName=firefox", "alias=None", "remoteUrl=None", "desiredCapabilities=None",
-            "browserOptions=None", "isWebDriverManager=false" })
-    public String openBrowser(String url, String... args) {
-...
-```
-->
-```
-@ArgumentNames({ "url", "*browserName=firefox", "*alias=None", "*remoteUrl=None", "*desiredCapabilities=None",
-            "*browserOptions=None", "*isWebDriverManager=false" })
-    public String openBrowser(String url, String... args) {
-...
-```
+- Varargs needs to be marked with prefix `*` to allow javalib-core to construct arguments correctly for reflection call. Because there can be only 1 vararg parameter, default values has to be changed to actual arguments as shown in previous example.
